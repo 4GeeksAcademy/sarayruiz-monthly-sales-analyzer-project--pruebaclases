@@ -24,7 +24,7 @@ sales_data = [
 
 def total_sales_by_product(data, product_key):
     """Calculates the total sales of a specific product in 30 days."""
-    pass
+    pass 34 #quitar el 34 luego. no sirve de nada, era para ejemplo del github
 
 
 def average_daily_sales(data, product_key):
